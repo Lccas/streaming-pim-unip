@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Palette - Baseado na referência -->
+    <color name="background_dark">#FF1E1E1E</color>
+    <color name="background_card">#FF2D2D2D</color>
+    <color name="background_card_hover">#FF3A3A3A</color>
+    
+    <!-- Purple Accents -->
+    <color name="purple_light">#FFBB86FC</color>
+    <color name="purple_primary">#FF9C27B0</color>
+    <color name="purple_dark">#FF7B1FA2</color>
+    <color name="purple_accent">#FFE1BEE7</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="text_hint">#FF808080</color>
+    
+    <!-- Legacy (mantido para compatibilidade) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF9C27B0</color>
+    <color name="purple_700">#FF7B1FA2</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#FF9C27B0</color>
+    <color name="primary_dark">#FF7B1FA2</color>
+    <color name="accent">#FFE1BEE7</color>
+</resources>
+

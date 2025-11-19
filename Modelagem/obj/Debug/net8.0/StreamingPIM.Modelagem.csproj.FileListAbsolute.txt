@@ -1,0 +1,4 @@
+C:\Users\Beatriz\source\repos\StreamingPIM.Modelagem\obj\Debug\net8.0\StreamingPIM.Modelagem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Beatriz\source\repos\StreamingPIM.Modelagem\obj\Debug\net8.0\StreamingPIM.Modelagem.AssemblyInfoInputs.cache
+C:\Users\Beatriz\source\repos\StreamingPIM.Modelagem\obj\Debug\net8.0\StreamingPIM.Modelagem.AssemblyInfo.cs
+C:\Users\Beatriz\source\repos\StreamingPIM.Modelagem\obj\Debug\net8.0\StreamingPIM.Modelagem.csproj.CoreCompileInputs.cache

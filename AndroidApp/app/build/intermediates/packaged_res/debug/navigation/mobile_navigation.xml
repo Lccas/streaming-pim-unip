@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_conteudos">
+
+    <fragment
+        android:id="@+id/navigation_conteudos"
+        android:name="com.streamingpim.android.fragments.ConteudosFragment"
+        android:label="@string/title_conteudos"
+        tools:layout="@layout/fragment_conteudos" />
+
+    <fragment
+        android:id="@+id/navigation_playlists"
+        android:name="com.streamingpim.android.fragments.PlaylistsFragment"
+        android:label="@string/title_playlists"
+        tools:layout="@layout/fragment_playlists" />
+
+    <fragment
+        android:id="@+id/navigation_criadores"
+        android:name="com.streamingpim.android.fragments.CriadoresFragment"
+        android:label="@string/title_criadores"
+        tools:layout="@layout/fragment_criadores" />
+
+    <fragment
+        android:id="@+id/navigation_perfil"
+        android:name="com.streamingpim.android.fragments.PerfilFragment"
+        android:label="@string/title_perfil"
+        tools:layout="@layout/fragment_perfil" />
+
+</navigation>
+

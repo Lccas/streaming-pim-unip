@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">StreamingPIM</string>
+    <string name="title_conteudos">Conteúdos</string>
+    <string name="title_playlists">Playlists</string>
+    <string name="title_criadores">Criadores</string>
+    <string name="title_perfil">Perfil</string>
+</resources>
+
