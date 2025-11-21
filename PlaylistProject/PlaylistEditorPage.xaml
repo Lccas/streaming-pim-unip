@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="PlaylistProject.Views.PlaylistEditorPage"
+    Title="Editar Playlist">
+  <VerticalStackLayout Padding="12">
+    <Label Text="Editar Playlist" FontSize="20" />
+    <Entry Placeholder="Título" Text="{Binding Title}" />
+    <Editor Placeholder="Descrição" Text="{Binding Description}" HeightRequest="100" />
+    <Button Text="Salvar" Command="{Binding SaveCommand}" />
+  </VerticalStackLayout>
+</ContentPage>

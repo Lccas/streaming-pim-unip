@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StreamingPIM.Modelagem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a4abdba280600d99ba85c437f37c4bfdb703f18")]
 [assembly: System.Reflection.AssemblyProductAttribute("StreamingPIM.Modelagem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StreamingPIM.Modelagem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

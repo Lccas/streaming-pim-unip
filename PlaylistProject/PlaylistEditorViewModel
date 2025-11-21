@@ -1,0 +1,27 @@
+using Microsoft.Maui.Controls;
+using System.Collections.Generic;
+using System.Threading.Tasks;
+
+namespace PlaylistProject.ViewModels
+{
+    public class PlaylistEditorViewModel : IQueryAttributable
+    {
+        public int PlaylistId { get; private set; }
+
+        public void ApplyQueryAttributes(IDictionary<string, object> query)
+        {
+            if (query != null && query.TryGetValue("playlistId", out var idObj) && int.TryParse(idObj?.ToString(), out var id))
+            {
+                PlaylistId = id;
+                // carregar dados de forma assíncrona se necessário
+                _ = LoadPlaylistAsync(id);
+            }
+        }
+
+        async Task LoadPlaylistAsync(int id)
+        {
+            // usar repositório para carregar
+            await Task.CompletedTask;
+        }
+    }
+}

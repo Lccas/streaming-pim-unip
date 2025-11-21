@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accent">#FFE1BEE7</color>
+    <color name="background_card">#FF2D2D2D</color>
+    <color name="background_card_hover">#FF3A3A3A</color>
+    <color name="background_dark">#FF1E1E1E</color>
+    <color name="black">#FF000000</color>
+    <color name="primary">#FF9C27B0</color>
+    <color name="primary_dark">#FF7B1FA2</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF9C27B0</color>
+    <color name="purple_700">#FF7B1FA2</color>
+    <color name="purple_accent">#FFE1BEE7</color>
+    <color name="purple_dark">#FF7B1FA2</color>
+    <color name="purple_light">#FFBB86FC</color>
+    <color name="purple_primary">#FF9C27B0</color>
+    <color name="text_hint">#FF808080</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">StreamingPIM</string>
+    <string name="title_conteudos">Conteúdos</string>
+    <string name="title_criadores">Criadores</string>
+    <string name="title_perfil">Perfil</string>
+    <string name="title_playlists">Playlists</string>
+    <style name="DialogTheme" parent="Theme.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@color/background_card</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="android:background">@color/background_card</item>
+    </style>
+    <style name="Theme.StreamingPIM" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimaryVariant">@color/purple_dark</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        
+        
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:colorBackground">@color/background_dark</item>
+        
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/background_dark</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+        
+        
+        <item name="android:navigationBarColor" ns1:targetApi="l">@color/background_dark</item>
+        
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        
+        
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+</resources>

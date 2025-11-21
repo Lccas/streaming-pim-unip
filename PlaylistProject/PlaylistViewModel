@@ -1,0 +1,6 @@
+// Exemplo de método em ViewModel para navegar e enviar playlistId como query
+public async Task EditPlaylistAsync(int playlistId)
+{
+    // monta a query string com o id
+    await Shell.Current.GoToAsync($"{nameof(Views.PlaylistEditorPage)}?playlistId={playlistId}");
+}

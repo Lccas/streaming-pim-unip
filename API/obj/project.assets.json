@@ -600,11 +600,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Leonardo\\Desktop\\Faculdade\\StreamingPIM.Modelagem\\StreamingPIM.Modelagem.csproj",
+      "projectUniqueName": "C:\\Users\\Leonardo\\Documents\\GitHub\\streaming-pim-unip\\api\\StreamingPIM.Modelagem.csproj",
       "projectName": "StreamingPIM.Modelagem",
-      "projectPath": "C:\\Users\\Leonardo\\Desktop\\Faculdade\\StreamingPIM.Modelagem\\StreamingPIM.Modelagem.csproj",
+      "projectPath": "C:\\Users\\Leonardo\\Documents\\GitHub\\streaming-pim-unip\\api\\StreamingPIM.Modelagem.csproj",
       "packagesPath": "C:\\Users\\Leonardo\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Leonardo\\Desktop\\Faculdade\\StreamingPIM.Modelagem\\obj\\",
+      "outputPath": "C:\\Users\\Leonardo\\Documents\\GitHub\\streaming-pim-unip\\api\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Leonardo\\AppData\\Roaming\\NuGet\\NuGet.Config"

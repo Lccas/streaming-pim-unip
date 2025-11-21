@@ -43,10 +43,10 @@ public class ConteudoAdapter extends RecyclerView.Adapter<ConteudoAdapter.ViewHo
         holder.textTitulo.setText(conteudo.getTitulo());
         holder.textTipo.setText(conteudo.getTipo());
         
-        if (conteudo.getCriador() != null) {
-            holder.textCriador.setText("Criador: " + conteudo.getCriador().getNome());
+        if (conteudo.getCriador() != null && conteudo.getCriador().getNome() != null) {
+            holder.textCriador.setText(conteudo.getCriador().getNome());
         } else {
-            holder.textCriador.setText("Criador: N/A");
+            holder.textCriador.setText("N/A");
         }
         
         holder.cardView.setOnClickListener(v -> {

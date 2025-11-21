@@ -39,10 +39,10 @@ com.streamingpim.android.app-lifecycle-runtime-2.6.2-37 C:\Users\Leonardo\.gradl
 com.streamingpim.android.app-recyclerview-1.3.2-38 C:\Users\Leonardo\.gradle\caches\transforms-3\e70b557cd04274fd79b842f90a2f5179\transformed\recyclerview-1.3.2\res
 com.streamingpim.android.app-jetified-appcompat-resources-1.6.1-39 C:\Users\Leonardo\.gradle\caches\transforms-3\eb005582472c4060f015437e9d5a5229\transformed\jetified-appcompat-resources-1.6.1\res
 com.streamingpim.android.app-core-1.9.0-40 C:\Users\Leonardo\.gradle\caches\transforms-3\f0f4ee7c3b88100b2d2cd4b05ab423cd\transformed\core-1.9.0\res
-com.streamingpim.android.app-pngs-41 C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\build\generated\res\pngs\debug
-com.streamingpim.android.app-resValues-42 C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\build\generated\res\resValues\debug
-com.streamingpim.android.app-packageDebugResources-43 C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.streamingpim.android.app-packageDebugResources-44 C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.streamingpim.android.app-merged_res-45 C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\build\intermediates\merged_res\debug
-com.streamingpim.android.app-debug-46 C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\debug\res
-com.streamingpim.android.app-main-47 C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\res
+com.streamingpim.android.app-pngs-41 C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\build\generated\res\pngs\debug
+com.streamingpim.android.app-resValues-42 C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\build\generated\res\resValues\debug
+com.streamingpim.android.app-packageDebugResources-43 C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.streamingpim.android.app-packageDebugResources-44 C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.streamingpim.android.app-merged_res-45 C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\build\intermediates\merged_res\debug
+com.streamingpim.android.app-debug-46 C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\debug\res
+com.streamingpim.android.app-main-47 C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\res

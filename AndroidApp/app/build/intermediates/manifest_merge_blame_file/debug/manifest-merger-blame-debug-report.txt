@@ -9,11 +9,11 @@
 9        android:targetSdkVersion="34" />
 10
 11    <uses-permission android:name="android.permission.INTERNET" />
-11-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:5:5-67
-11-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:5:22-64
+11-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:5:22-64
 12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-12-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:6:5-79
-12-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:6:22-76
+12-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:6:22-76
 13
 14    <permission
 14-->[androidx.core:core:1.9.0] C:\Users\Leonardo\.gradle\caches\transforms-3\f0f4ee7c3b88100b2d2cd4b05ab423cd\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
@@ -27,63 +27,63 @@
 18-->[androidx.core:core:1.9.0] C:\Users\Leonardo\.gradle\caches\transforms-3\f0f4ee7c3b88100b2d2cd4b05ab423cd\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
 19
 20    <application
-20-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:8:5-37:19
+20-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:8:5-37:19
 21        android:allowBackup="true"
-21-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:9:9-35
+21-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:9:9-35
 22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 22-->[androidx.core:core:1.9.0] C:\Users\Leonardo\.gradle\caches\transforms-3\f0f4ee7c3b88100b2d2cd4b05ab423cd\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
 23        android:debuggable="true"
 24        android:extractNativeLibs="false"
 25        android:hardwareAccelerated="true"
-25-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:16:9-43
+25-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:16:9-43
 26        android:icon="@android:drawable/ic_menu_view"
-26-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:10:9-54
+26-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:10:9-54
 27        android:label="@string/app_name"
-27-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:11:9-41
+27-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:11:9-41
 28        android:roundIcon="@android:drawable/ic_menu_view"
-28-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:12:9-59
+28-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:12:9-59
 29        android:supportsRtl="true"
-29-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:13:9-35
+29-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:13:9-35
 30        android:testOnly="true"
 31        android:theme="@style/Theme.StreamingPIM"
-31-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:14:9-50
+31-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:14:9-50
 32        android:usesCleartextTraffic="true" >
-32-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:15:9-44
+32-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:15:9-44
 33        <activity
-33-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:18:9-26:20
+33-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:18:9-26:20
 34            android:name="com.streamingpim.android.LoginActivity"
-34-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:19:13-42
+34-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:19:13-42
 35            android:exported="true"
-35-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:20:13-36
+35-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:20:13-36
 36            android:theme="@style/Theme.StreamingPIM" >
-36-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:21:13-54
+36-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:21:13-54
 37            <intent-filter>
-37-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:22:13-25:29
+37-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:22:13-25:29
 38                <action android:name="android.intent.action.MAIN" />
-38-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:23:17-69
-38-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:23:25-66
+38-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:23:17-69
+38-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:23:25-66
 39
 40                <category android:name="android.intent.category.LAUNCHER" />
-40-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:24:17-77
-40-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:24:27-74
+40-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:24:17-77
+40-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:24:27-74
 41            </intent-filter>
 42        </activity>
 43        <activity
-43-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:28:9-31:57
+43-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:28:9-31:57
 44            android:name="com.streamingpim.android.RegisterActivity"
-44-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:29:13-45
+44-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:29:13-45
 45            android:exported="false"
-45-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:30:13-37
+45-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:30:13-37
 46            android:theme="@style/Theme.StreamingPIM" />
-46-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:31:13-54
+46-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:31:13-54
 47        <activity
-47-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:33:9-36:57
+47-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:33:9-36:57
 48            android:name="com.streamingpim.android.MainActivity"
-48-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:34:13-41
+48-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:34:13-41
 49            android:exported="false"
-49-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:35:13-37
+49-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:35:13-37
 50            android:theme="@style/Theme.StreamingPIM" />
-50-->C:\Users\Leonardo\Desktop\Faculdade\StreamingPIMAndroid\app\src\main\AndroidManifest.xml:36:13-54
+50-->C:\Users\Leonardo\Documents\GitHub\streaming-pim-unip\AndroidApp\app\src\main\AndroidManifest.xml:36:13-54
 51
 52        <provider
 52-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Leonardo\.gradle\caches\transforms-3\4ef2d37eca9ad04b2c397a091ea18fe4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20

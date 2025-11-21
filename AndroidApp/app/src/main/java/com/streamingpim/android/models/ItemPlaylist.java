@@ -1,9 +1,18 @@
 package com.streamingpim.android.models;
 
+import com.google.gson.annotations.SerializedName;
+
 public class ItemPlaylist {
+    @SerializedName(value = "PlaylistId", alternate = {"playlistId"})
     private int playlistId;
+    
+    @SerializedName(value = "Playlist", alternate = {"playlist"})
     private Playlist playlist;
+    
+    @SerializedName(value = "ConteudoId", alternate = {"conteudoId"})
     private int conteudoId;
+    
+    @SerializedName(value = "Conteudo", alternate = {"conteudo"})
     private Conteudo conteudo;
 
     public ItemPlaylist() {

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "pXnpdrUnzXw=",
+  "dgSpecHash": "uNW8znaHljE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Leonardo\\Desktop\\Faculdade\\StreamingPIM.Modelagem\\StreamingPIM.Modelagem.csproj",
+  "projectFilePath": "C:\\Users\\Leonardo\\Documents\\GitHub\\streaming-pim-unip\\API\\StreamingPIM.Modelagem.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Leonardo\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\Leonardo\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.0\\microsoft.entityframeworkcore.10.0.0.nupkg.sha512",
